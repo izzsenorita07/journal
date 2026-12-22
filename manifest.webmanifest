@@ -1,0 +1,16 @@
+{
+  "name": "Pinkday Planner",
+  "short_name": "Pinkday",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff7f7",
+  "theme_color": "#f8dce4",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
